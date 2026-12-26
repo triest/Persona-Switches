@@ -1,0 +1,16 @@
+.venv/
+.venv-gpu/
+faces/
+test_data/
+models/
+__pycache__/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.webp
+!snape_reference.jpg
+!snape_head_mask.png
